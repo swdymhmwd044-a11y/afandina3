@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="أفندينا للحلويات - الحلاوة ليها عنوان. اطلب بوكس الحلويات أو عرض المانجا بالتوصيل في الخانكة." />
+  <title>أفندينا | الحلاوة ليها عنوان</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{--brown:#4b2d20;--brown2:#70452f;--cream:#fff9ef;--beige:#ead8c2;--gold:#c79a55;--ink:#30231c;--muted:#806f62;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:'Cairo',sans-serif;background:var(--cream);color:var(--ink)}
+    a{color:inherit;text-decoration:none}.container{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(255,249,239,.95);backdrop-filter:blur(10px);border-bottom:1px solid #eadfce}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-size:27px;font-weight:900;color:var(--brown)}.brand span{display:block;font-size:11px;letter-spacing:1px;color:var(--gold);margin-top:-8px}
+    nav{display:flex;gap:24px;font-weight:700;font-size:14px}nav a:hover{color:var(--gold)}.nav-btn,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--brown);color:white;padding:11px 20px;border-radius:30px;font-weight:800;border:0;cursor:pointer;font-family:inherit}.nav-btn:hover,.btn:hover{background:var(--brown2)}
+    .hero{padding:58px 0 50px;background:linear-gradient(120deg,#f3e6d4,#fff9ef 60%,#ead8c2)}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:38px;align-items:center}.eyebrow{color:var(--gold);font-weight:900}.hero h1{font-size:clamp(32px,5vw,55px);line-height:1.35;color:var(--brown);margin:8px 0 14px}.hero p{font-size:17px;line-height:2;color:var(--muted);margin:0 0 24px}.hero-photo{height:370px;border-radius:28px;overflow:hidden;box-shadow:0 18px 45px #4b2d2025;border:7px solid #fff}.hero-photo img{width:100%;height:100%;object-fit:cover}
+    .section{padding:58px 0}.section-title{text-align:center;margin-bottom:30px}.section-title h2{font-size:32px;color:var(--brown);margin:0 0 6px}.section-title p{color:var(--muted);margin:0}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature{background:#fff;padding:20px;border:1px solid #eee1d0;border-radius:18px;text-align:center}.feature b{display:block;color:var(--brown);font-size:17px}.feature span{color:var(--muted);font-size:14px}
+    .products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.product{background:white;border-radius:24px;overflow:hidden;border:1px solid #eadfce;box-shadow:0 10px 28px #4b2d2010}.product img{width:100%;height:300px;object-fit:cover;display:block}.product-body{padding:22px}.product h3{margin:0 0 8px;color:var(--brown);font-size:22px}.product p{margin:0 0 14px;color:var(--muted);line-height:1.8}.product-bottom{display:flex;justify-content:space-between;align-items:center;gap:12px}.price{font-size:24px;font-weight:900;color:var(--brown)}.price small{font-size:13px;font-weight:600;color:var(--muted)}
+    .order-area{background:#f1e5d5}.order-layout{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}.panel{background:#fff;border:1px solid #eadfce;border-radius:22px;padding:24px}.panel h3{color:var(--brown);margin:0 0 16px;font-size:22px}.cart-empty{color:var(--muted);text-align:center;padding:25px 0}.cart-row{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid #eee4d8;padding:12px 0}.cart-row:last-child{border:0}.cart-name{font-weight:800}.cart-sub{font-size:13px;color:var(--muted)}.qty{display:flex;align-items:center;gap:8px}.qty button{width:28px;height:28px;border:0;border-radius:50%;background:#efe3d4;color:var(--brown);font-size:18px;cursor:pointer}.total-line{display:flex;justify-content:space-between;padding-top:15px;margin-top:10px;border-top:1px dashed #d8c5ad;font-weight:900;font-size:19px}
+    label{display:block;font-weight:800;color:var(--brown);margin:12px 0 6px}input,textarea,select{width:100%;padding:12px 14px;border:1px solid #ddcdb9;border-radius:12px;background:#fffdf9;font:inherit;outline:none}input:focus,textarea:focus,select:focus{border-color:var(--gold)}textarea{min-height:82px;resize:vertical}.hint{font-size:13px;color:var(--muted);line-height:1.7}.full{width:100%;margin-top:16px}.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.info{background:#fff;padding:20px;border-radius:18px;border:1px solid #eadfce}.info b{color:var(--brown);display:block;margin-bottom:5px}.info span{color:var(--muted);font-size:14px}
+    footer{background:var(--brown);color:#fff;padding:30px 0;text-align:center}footer strong{font-size:23px}footer p{color:#ead8c2;margin:5px 0 0}.whatsapp{position:fixed;bottom:20px;left:20px;z-index:20;background:#218c53;color:#fff;padding:13px 18px;border-radius:35px;font-weight:900;box-shadow:0 8px 25px #0002}
+    @media(max-width:760px){nav{display:none}.hero-grid,.order-layout{grid-template-columns:1fr}.hero{padding-top:35px}.hero-photo{height:270px}.features,.info-grid{grid-template-columns:1fr}.products{grid-template-columns:1fr}.product img{height:260px}.nav{min-height:66px}.brand{font-size:23px}}
+  </style>
+</head>
+<body>
+<header><div class="container nav">
+  <a class="brand" href="#home">أفندينا <span>الحلاوة ليها عنوان</span></a>
+  <nav><a href="#home">الرئيسية</a><a href="#products">منتجاتنا</a><a href="#order">اطلب دلوقتي</a><a href="#delivery">التوصيل</a></nav>
+  <a class="nav-btn" href="#products">شوف المنتجات</a>
+</div></header>
+
+<main>
+<section class="hero" id="home"><div class="container hero-grid">
+  <div><div class="eyebrow">✨ أهلاً بيكم في أفندينا</div><h1>حلي يومك بلمّة حلوة وطعم يفرّح القلب! 🥭</h1><p>حلويات لذيذة تكمّل جمعتكم وتخلّي مناسباتكم أحلى. اختار اللي بتحبه واطلبه بسهولة، والتوصيل لحد عندك في الخانكة.</p><a class="btn" href="#products">اكتشف منتجاتنا</a></div>
+  <div class="hero-photo"><img src="images/mango.webp" alt="عرض علب المانجا من أفندينا"></div>
+</div></section>
+
+<section class="section"><div class="container features">
+  <div class="feature"><b>🍰 طعم يفرّح</b><span>اختيارات حلوة تناسب اللمة والمناسبات</span></div>
+  <div class="feature"><b>🎁 مناسب لكل لمة</b><span>للعزومات والزيارات والهدايا</span></div>
+  <div class="feature"><b>🛵 توصيل للخانكة</b><span>اطلب وإحنا نأكد معاك تفاصيل التوصيل</span></div>
+</div></section>
+
+<section class="section" id="products"><div class="container">
+  <div class="section-title"><h2>اختار حلاوتك ❤️</h2><p>اختار المنتج واضغط «أضف للسلة»</p></div>
+  <div class="products">
+    <article class="product"><img src="images/mango.webp" alt="عرض 5 علب مانجا من أفندينا"><div class="product-body"><h3>عرض المانجا – 5 علب</h3><p>خمس علب مانجا بطعم يظبط اللمة ويحلّي يومك.</p><div class="product-bottom"><div class="price">250 <small>جنيه</small></div><button class="btn" onclick="addToCart('mango')">أضف للسلة</button></div></div></article>
+    <article class="product"><img src="images/sweets.webp" alt="بوكس حلويات أفندينا"><div class="product-body"><h3>بوكس الحلويات</h3><p>تشكيلة حلويات متنوعة مناسبة للمشاركة والضيافة.</p><div class="product-bottom"><div class="price">200 <small>جنيه</small></div><button class="btn" onclick="addToCart('box')">أضف للسلة</button></div></div></article>
+  </div>
+</div></section>
+
+<section class="section order-area" id="order"><div class="container"><div class="section-title"><h2>سلتك وطلبك</h2><p>راجع طلبك واكتب بيانات التوصيل، وهنفتحلك واتساب لتأكيد الطلب</p></div>
+  <div class="order-layout">
+    <div class="panel"><h3>🛒 سلة المشتريات</h3><div id="cartItems" class="cart-empty">السلة فاضية، اختار حاجة من منتجاتنا الأول 😍</div><div id="totalLine" class="total-line" style="display:none"><span>الإجمالي</span><span id="total">0 جنيه</span></div></div>
+    <form class="panel" id="checkoutForm"><h3>📦 بيانات التوصيل</h3>
+      <label for="customerName">الاسم</label><input id="customerName" required placeholder="اكتب اسمك">
+      <label for="phone">رقم الموبايل</label><input id="phone" required inputmode="tel" placeholder="01xxxxxxxxx">
+      <label for="address">العنوان بالتفصيل داخل الخانكة</label><input id="address" required placeholder="المنطقة والشارع وأقرب علامة مميزة">
+      <label for="delivery">مصاريف التوصيل</label><select id="delivery"><option value="20">20 جنيه (مبدئيًا)</option><option value="30">30 جنيه (مبدئيًا)</option></select>
+      <p class="hint">مصاريف التوصيل من 20 إلى 30 جنيه حسب المنطقة، وهنأكد المبلغ النهائي معاك على واتساب.</p>
+      <label for="notes">ملاحظات (اختياري)</label><textarea id="notes" placeholder="أي تفاصيل إضافية للطلب"></textarea>
+      <button class="btn full" type="submit">إرسال الطلب على واتساب</button>
+    </form>
+  </div>
+</div></section>
+
+<section class="section" id="delivery"><div class="container"><div class="section-title"><h2>معلومات تهمك</h2><p>كل تفاصيل الطلب في مكان واحد</p></div><div class="info-grid">
+  <div class="info"><b>📍 منطقة التوصيل</b><span>الخانكة فقط حاليًا</span></div>
+  <div class="info"><b>🛵 مصاريف التوصيل</b><span>من 20 إلى 30 جنيه حسب العنوان، ويتم التأكيد قبل إتمام الطلب</span></div>
+  <div class="info"><b>💵 طريقة الدفع</b><span>كاش عند الاستلام</span></div>
+</div></div></section>
+</main>
+<footer><div class="container"><strong>أفندينا</strong><p>الحلاوة ليها عنوان ✨</p><p>للطلب والاستفسار: 01014449536</p><p>© أفندينا</p></div></footer>
+<a class="whatsapp" href="https://wa.me/201014449536" target="_blank" rel="noopener">واتساب 💬</a>
+
+<script>
+  const products = {
+    mango: { name: 'عرض المانجا (5 علب)', price: 250 },
+    box: { name: 'بوكس الحلويات', price: 200 }
+  };
+  let cart = {};
+  function addToCart(id){cart[id]=(cart[id]||0)+1;renderCart();document.getElementById('order').scrollIntoView({behavior:'smooth'});}
+  function changeQty(id,amount){cart[id]=(cart[id]||0)+amount;if(cart[id]<=0)delete cart[id];renderCart();}
+  function renderCart(){
+    const area=document.getElementById('cartItems');const keys=Object.keys(cart);
+    if(!keys.length){area.className='cart-empty';area.innerHTML='السلة فاضية، اختار حاجة من منتجاتنا الأول 😍';document.getElementById('totalLine').style.display='none';return;}
+    area.className='';let sum=0;
+    area.innerHTML=keys.map(id=>{const p=products[id],q=cart[id],sub=p.price*q;sum+=sub;return `<div class="cart-row"><div><div class="cart-name">${p.name}</div><div class="cart-sub">${p.price} جنيه × ${q} = ${sub} جنيه</div></div><div class="qty"><button type="button" onclick="changeQty('${id}',-1)">−</button><b>${q}</b><button type="button" onclick="changeQty('${id}',1)">+</button></div></div>`;}).join('');
+    document.getElementById('total').textContent=sum+' جنيه';document.getElementById('totalLine').style.display='flex';
+  }
+  document.getElementById('checkoutForm').addEventListener('submit',function(e){
+    e.preventDefault();if(!Object.keys(cart).length){alert('السلة فاضية! اختار منتج الأول.');return;}
+    const name=document.getElementById('customerName').value.trim();const phone=document.getElementById('phone').value.trim();const address=document.getElementById('address').value.trim();const delivery=Number(document.getElementById('delivery').value);const notes=document.getElementById('notes').value.trim();
+    const lines=Object.keys(cart).map(id=>`- ${products[id].name} × ${cart[id]} = ${products[id].price*cart[id]} جنيه`);
+    const subtotal=Object.keys(cart).reduce((s,id)=>s+products[id].price*cart[id],0);
+    const message=`طلب جديد من موقع أفندينا 🍰%0A%0Aالاسم: ${encodeURIComponent(name)}%0Aرقم الموبايل: ${encodeURIComponent(phone)}%0Aالعنوان: ${encodeURIComponent(address)}%0A%0Aالمنتجات:%0A${encodeURIComponent(lines.join('\n'))}%0A%0Aقيمة المنتجات: ${subtotal} جنيه%0Aالتوصيل (مبدئي): ${delivery} جنيه%0Aالإجمالي المبدئي: ${subtotal+delivery} جنيه%0A%0Aملاحظات: ${encodeURIComponent(notes||'لا يوجد')}%0A%0Aبرجاء تأكيد الطلب ومصاريف التوصيل النهائية.`;
+    window.open('https://wa.me/201014449536?text='+message,'_blank');
+  });
+</script>
+</body>
+</html>
